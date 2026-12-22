@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="880" height="420" fill="#ffffff"/>
+<text x="64" y="24" font-size="16" font-weight="600" fill="#1f1f1f">Allice MoE v1 pre-training loss (excerpts from the console log)</text>
+<text x="64" y="42" font-size="12" fill="#5c5c5c">Each dot is the loss of one optimizer step (8 × 512 tokens), not an average. 122 logged steps; the full curve was only kept in a private W&amp;B run.</text>
+<line x1="64" x2="856" y1="364.0" y2="364.0" stroke="#e6e6e6" stroke-width="1"/><text x="56" y="368.0" font-size="11" fill="#5c5c5c" text-anchor="end">0</text>
+<line x1="64" x2="856" y1="308.0" y2="308.0" stroke="#e6e6e6" stroke-width="1"/><text x="56" y="312.0" font-size="11" fill="#5c5c5c" text-anchor="end">2</text>
+<line x1="64" x2="856" y1="252.0" y2="252.0" stroke="#e6e6e6" stroke-width="1"/><text x="56" y="256.0" font-size="11" fill="#5c5c5c" text-anchor="end">4</text>
+<line x1="64" x2="856" y1="196.0" y2="196.0" stroke="#e6e6e6" stroke-width="1"/><text x="56" y="200.0" font-size="11" fill="#5c5c5c" text-anchor="end">6</text>
+<line x1="64" x2="856" y1="140.0" y2="140.0" stroke="#e6e6e6" stroke-width="1"/><text x="56" y="144.0" font-size="11" fill="#5c5c5c" text-anchor="end">8</text>
+<line x1="64" x2="856" y1="84.0" y2="84.0" stroke="#e6e6e6" stroke-width="1"/><text x="56" y="88.0" font-size="11" fill="#5c5c5c" text-anchor="end">10</text>
+<text x="64.0" y="382" font-size="11" fill="#5c5c5c" text-anchor="middle">0k</text>
+<text x="222.4" y="382" font-size="11" fill="#5c5c5c" text-anchor="middle">100k</text>
+<text x="380.8" y="382" font-size="11" fill="#5c5c5c" text-anchor="middle">200k</text>
+<text x="539.2" y="382" font-size="11" fill="#5c5c5c" text-anchor="middle">300k</text>
+<text x="697.6" y="382" font-size="11" fill="#5c5c5c" text-anchor="middle">400k</text>
+<text x="856.0" y="382" font-size="11" fill="#5c5c5c" text-anchor="middle">500k</text>
+<line x1="64" x2="856" y1="364" y2="364" stroke="#8a8a8a" stroke-width="1"/>
+<text x="460.0" y="408" font-size="12" fill="#5c5c5c" text-anchor="middle">optimizer step (4,096 tokens each; 500k steps = 2.05B tokens)</text>
+<text transform="translate(16 210.0) rotate(-90)" font-size="12" fill="#5c5c5c" text-anchor="middle">cross-entropy loss</text>
+<line x1="64" x2="856" y1="73.6" y2="73.6" stroke="#8a8a8a" stroke-dasharray="4 4" stroke-width="1"/><text x="852" y="67.6" font-size="11" fill="#5c5c5c" text-anchor="end">random guessing, ln(32000) = 10.37</text>
+<circle cx="64.0" cy="65.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 10: loss 10.6788</title></circle>
+<circle cx="64.0" cy="67.2" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 20: loss 10.6006</title></circle>
+<circle cx="168.1" cy="266.7" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 65,700: loss 3.4758</title></circle>
+<circle cx="412.5" cy="260.3" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 220,010: loss 3.7024</title></circle>
+<circle cx="421.9" cy="268.1" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 225,930: loss 3.425</title></circle>
+<circle cx="421.9" cy="256.3" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 225,940: loss 3.8461</title></circle>
+<circle cx="421.9" cy="251.4" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 225,950: loss 4.0224</title></circle>
+<circle cx="421.9" cy="256.8" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 225,960: loss 3.8275</title></circle>
+<circle cx="421.9" cy="257.1" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 225,970: loss 3.8194</title></circle>
+<circle cx="422.0" cy="288.5" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 225,980: loss 2.6967</title></circle>
+<circle cx="422.0" cy="242.1" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 225,990: loss 4.354</title></circle>
+<circle cx="422.0" cy="185.8" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 226,000: loss 6.3651</title></circle>
+<circle cx="570.8" cy="276.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 319,930: loss 3.1419</title></circle>
+<circle cx="570.8" cy="284.5" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 319,940: loss 2.8381</title></circle>
+<circle cx="570.8" cy="258.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 319,950: loss 3.7843</title></circle>
+<circle cx="570.8" cy="282.3" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 319,960: loss 2.9162</title></circle>
+<circle cx="570.8" cy="255.3" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 319,970: loss 3.8838</title></circle>
+<circle cx="570.8" cy="268.9" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 319,980: loss 3.396</title></circle>
+<circle cx="570.9" cy="259.9" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 319,990: loss 3.719</title></circle>
+<circle cx="570.9" cy="266.9" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 320,000: loss 3.4695</title></circle>
+<circle cx="595.4" cy="266.1" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,460: loss 3.4953</title></circle>
+<circle cx="595.4" cy="232.2" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,470: loss 4.7089</title></circle>
+<circle cx="595.4" cy="263.7" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,480: loss 3.5823</title></circle>
+<circle cx="595.4" cy="282.5" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,490: loss 2.9124</title></circle>
+<circle cx="595.4" cy="257.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,500: loss 3.8231</title></circle>
+<circle cx="595.4" cy="284.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,510: loss 2.8587</title></circle>
+<circle cx="595.5" cy="277.9" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,520: loss 3.0763</title></circle>
+<circle cx="595.5" cy="264.3" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,530: loss 3.5623</title></circle>
+<circle cx="595.5" cy="261.5" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,540: loss 3.6591</title></circle>
+<circle cx="595.5" cy="258.2" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,550: loss 3.7782</title></circle>
+<circle cx="595.5" cy="214.4" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,560: loss 5.3446</title></circle>
+<circle cx="595.5" cy="250.8" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,570: loss 4.0432</title></circle>
+<circle cx="595.6" cy="268.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,580: loss 3.4302</title></circle>
+<circle cx="595.6" cy="277.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,590: loss 3.1078</title></circle>
+<circle cx="595.6" cy="274.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,600: loss 3.2139</title></circle>
+<circle cx="595.6" cy="266.8" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,610: loss 3.4719</title></circle>
+<circle cx="595.6" cy="278.6" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,620: loss 3.0513</title></circle>
+<circle cx="595.6" cy="268.2" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,630: loss 3.4212</title></circle>
+<circle cx="595.7" cy="264.3" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,640: loss 3.5618</title></circle>
+<circle cx="595.7" cy="255.4" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,650: loss 3.8781</title></circle>
+<circle cx="595.7" cy="281.7" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,660: loss 2.9403</title></circle>
+<circle cx="595.7" cy="266.1" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,670: loss 3.498</title></circle>
+<circle cx="595.7" cy="270.7" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,680: loss 3.3333</title></circle>
+<circle cx="595.7" cy="264.5" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,690: loss 3.5533</title></circle>
+<circle cx="595.7" cy="305.1" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,700: loss 2.103</title></circle>
+<circle cx="595.8" cy="247.8" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,710: loss 4.1497</title></circle>
+<circle cx="595.8" cy="282.9" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,720: loss 2.8959</title></circle>
+<circle cx="595.8" cy="253.1" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,730: loss 3.9625</title></circle>
+<circle cx="595.8" cy="275.3" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,740: loss 3.1681</title></circle>
+<circle cx="595.8" cy="262.3" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,750: loss 3.6331</title></circle>
+<circle cx="595.8" cy="250.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,760: loss 4.0712</title></circle>
+<circle cx="595.9" cy="266.8" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,770: loss 3.4703</title></circle>
+<circle cx="595.9" cy="253.8" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,780: loss 3.9371</title></circle>
+<circle cx="595.9" cy="246.9" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,790: loss 4.1819</title></circle>
+<circle cx="595.9" cy="266.9" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,800: loss 3.4665</title></circle>
+<circle cx="595.9" cy="256.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,810: loss 3.8568</title></circle>
+<circle cx="595.9" cy="267.1" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,820: loss 3.4605</title></circle>
+<circle cx="596.0" cy="256.8" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,830: loss 3.8279</title></circle>
+<circle cx="596.0" cy="284.8" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,840: loss 2.8299</title></circle>
+<circle cx="596.0" cy="271.2" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,850: loss 3.3158</title></circle>
+<circle cx="596.0" cy="260.1" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 335,860: loss 3.7094</title></circle>
+<circle cx="732.7" cy="291.7" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,140: loss 2.5804</title></circle>
+<circle cx="732.7" cy="264.7" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,150: loss 3.5457</title></circle>
+<circle cx="732.7" cy="261.9" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,160: loss 3.648</title></circle>
+<circle cx="732.7" cy="261.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,170: loss 3.6796</title></circle>
+<circle cx="732.7" cy="267.1" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,180: loss 3.462</title></circle>
+<circle cx="732.7" cy="284.5" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,190: loss 2.8387</title></circle>
+<circle cx="732.8" cy="243.1" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,200: loss 4.3174</title></circle>
+<circle cx="732.8" cy="264.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,210: loss 3.5705</title></circle>
+<circle cx="732.8" cy="268.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,220: loss 3.4285</title></circle>
+<circle cx="732.8" cy="263.8" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,230: loss 3.5777</title></circle>
+<circle cx="732.8" cy="253.2" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,240: loss 3.9583</title></circle>
+<circle cx="732.8" cy="261.8" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,250: loss 3.6491</title></circle>
+<circle cx="732.9" cy="303.9" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,260: loss 2.1456</title></circle>
+<circle cx="732.9" cy="283.6" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,270: loss 2.87</title></circle>
+<circle cx="732.9" cy="268.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,280: loss 3.427</title></circle>
+<circle cx="732.9" cy="267.3" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,290: loss 3.455</title></circle>
+<circle cx="732.9" cy="265.8" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,300: loss 3.5073</title></circle>
+<circle cx="732.9" cy="249.7" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,310: loss 4.0823</title></circle>
+<circle cx="733.0" cy="264.3" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,320: loss 3.5594</title></circle>
+<circle cx="733.0" cy="241.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,330: loss 4.393</title></circle>
+<circle cx="733.0" cy="272.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,340: loss 3.2854</title></circle>
+<circle cx="733.0" cy="264.6" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,350: loss 3.5517</title></circle>
+<circle cx="733.0" cy="250.4" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,360: loss 4.0575</title></circle>
+<circle cx="733.0" cy="257.9" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,370: loss 3.7883</title></circle>
+<circle cx="733.0" cy="254.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,380: loss 3.9282</title></circle>
+<circle cx="733.1" cy="265.1" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,390: loss 3.5324</title></circle>
+<circle cx="733.1" cy="267.7" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,400: loss 3.4396</title></circle>
+<circle cx="733.1" cy="267.9" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,410: loss 3.4304</title></circle>
+<circle cx="733.1" cy="255.3" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,420: loss 3.8822</title></circle>
+<circle cx="733.1" cy="268.5" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,430: loss 3.4118</title></circle>
+<circle cx="733.1" cy="264.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,440: loss 3.5702</title></circle>
+<circle cx="733.2" cy="259.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,450: loss 3.7492</title></circle>
+<circle cx="733.2" cy="288.5" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,460: loss 2.6972</title></circle>
+<circle cx="733.2" cy="265.1" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,470: loss 3.5332</title></circle>
+<circle cx="733.2" cy="269.3" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,480: loss 3.3815</title></circle>
+<circle cx="733.2" cy="244.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,490: loss 4.2864</title></circle>
+<circle cx="733.2" cy="279.5" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,500: loss 3.0169</title></circle>
+<circle cx="733.3" cy="231.4" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,510: loss 4.7356</title></circle>
+<circle cx="733.3" cy="264.7" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,520: loss 3.547</title></circle>
+<circle cx="733.3" cy="280.1" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,530: loss 2.9948</title></circle>
+<circle cx="733.3" cy="278.5" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,540: loss 3.0522</title></circle>
+<circle cx="733.3" cy="254.3" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,550: loss 3.9162</title></circle>
+<circle cx="733.3" cy="266.1" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,560: loss 3.4956</title></circle>
+<circle cx="733.4" cy="262.8" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,570: loss 3.6148</title></circle>
+<circle cx="733.4" cy="268.7" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,580: loss 3.4027</title></circle>
+<circle cx="733.4" cy="266.4" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,590: loss 3.4841</title></circle>
+<circle cx="733.4" cy="262.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,600: loss 3.6439</title></circle>
+<circle cx="733.4" cy="272.3" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,610: loss 3.2734</title></circle>
+<circle cx="733.4" cy="285.8" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,620: loss 2.7943</title></circle>
+<circle cx="733.4" cy="270.4" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,630: loss 3.342</title></circle>
+<circle cx="733.5" cy="273.9" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,640: loss 3.2173</title></circle>
+<circle cx="733.5" cy="269.8" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,650: loss 3.3655</title></circle>
+<circle cx="733.5" cy="269.9" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,660: loss 3.3594</title></circle>
+<circle cx="733.5" cy="265.4" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,670: loss 3.5221</title></circle>
+<circle cx="733.5" cy="286.2" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,680: loss 2.7776</title></circle>
+<circle cx="733.5" cy="277.4" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,690: loss 3.0918</title></circle>
+<circle cx="733.6" cy="258.6" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,700: loss 3.7637</title></circle>
+<circle cx="733.6" cy="243.0" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,710: loss 4.3199</title></circle>
+<circle cx="733.6" cy="272.9" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 422,720: loss 3.2529</title></circle>
+<circle cx="856.0" cy="271.7" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 499,990: loss 3.2952</title></circle>
+<circle cx="856.0" cy="254.6" r="3.5" fill="#257de0" fill-opacity="0.75" stroke="#ffffff" stroke-width="1"><title>step 500,000: loss 3.9064</title></circle>
+</svg>

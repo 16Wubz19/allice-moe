@@ -1,0 +1,48 @@
+import torch
+from transformers import AutoTokenizer
+from model import MoELanguageModel
+from config import ModelConfig
+import sys
+
+TOKENIZER_DIR = "/mnt/training-data/tokenizer"
+CHECKPOINT = "/mnt/training-data/checkpoints/step_500000.pt"
+
+device = torch.device("cuda")
+tokenizer = AutoTokenizer.from_pretrained(TOKENIZER_DIR)
+config = ModelConfig()
+model = MoELanguageModel(config).to(device)
+
+ckpt = torch.load(CHECKPOINT, map_location=device)
+model.load_state_dict(ckpt["model"])
+model.eval()
+
+prompt = sys.argv[1] if len(sys.argv) > 1 else "The history of artificial intelligence"
+temperature = 0.7
+top_p = 0.95
+
+inputs = tokenizer.encode(prompt, return_tensors="pt").to(device)
+
+with torch.no_grad():
+    for _ in range(200):
+        logits, _ = model(inputs)
+        logits = logits[:, -1, :] / temperature
+
+        # Repetition penalty
+        for token_id in set(inputs[0].tolist()):
+            logits[0][token_id] /= 1.3
+
+        # Top-p sampling
+        sorted_logits, sorted_indices = torch.sort(logits, descending=True)
+        cumulative_probs = torch.cumsum(torch.softmax(sorted_logits, dim=-1), dim=-1)
+        sorted_indices_to_remove = cumulative_probs > top_p
+        sorted_indices_to_remove[..., 1:] = sorted_indices_to_remove[..., :-1].clone()
+        sorted_indices_to_remove[..., 0] = 0
+        indices_to_remove = sorted_indices_to_remove.scatter(1, sorted_indices, sorted_indices_to_remove)
+        logits[indices_to_remove] = float('-inf')
+
+        probs = torch.softmax(logits, dim=-1)
+        next_token = torch.multinomial(probs, 1)
+        inputs = torch.cat([inputs, next_token], dim=1)
+
+output = tokenizer.decode(inputs[0].tolist(), skip_special_tokens=True)
+print(output)
