@@ -107,6 +107,18 @@ The logged loss fell from 7.7 to a median of 1.11 around step 6,200, and W&B rep
 6. **Mask padding** in fine-tuning (`ignore_index`) and fine-tune with AdamW, or 8-bit Adam to fit in 12 GB.
 7. **Back up the checkpoints.** The trained weights were saved to a NAS dataset that no longer exists, and no other copy has turned up, so they are not published here.
 
+## Version 2 (ready, not trained yet)
+
+`v2/` is the same 392M model with the fixes above, set up to train on Kaggle's free GPUs (2x T4, ~30 h a week):
+
+- Switch-Transformer load-balancing loss (real routing fractions) plus a router z-loss for fp16 stability
+- experts get their tokens through one sort instead of a mask per expert; fused attention; a KV cache for generation
+- 131,072 tokens per optimizer step (v1: 4,096), 1,024-token context (v1: 512), gradient checkpointing to fit 16 GB
+- a held-out set: validation loss and perplexity every 250 steps in `metrics.csv`, next to train loss, learning rate and tokens/s
+- streams FineWeb-Edu from Hugging Face (no 900 GB download first), saves and resumes across 12-hour Kaggle sessions, and exports the weights as an ~785 MB fp16 file
+
+`python v2/test_model.py` checks it: parameter count = v1, the new expert routing gives the same output as the old loop, the balance loss is 1.0 for even routing and 4.0 for collapsed routing, and cached generation gives exactly the same tokens as recomputing. A short run on the RTX 4070 trained, evaluated, saved and resumed correctly. How to run it: open `v2/kaggle.ipynb` on Kaggle (instructions inside).
+
 ## The other "Allice": a 7B fine-tune, not trained from scratch
 
 Separately, I have a 7B "Allice" chat model. That one is **Mistral-7B-Instruct-v0.3 with a LoRA fine-tune** (QLoRA, 4-bit base), not something I trained from zero:
@@ -125,6 +137,7 @@ Its weights and training data are not published because the conversations are pe
 ## Repo layout
 
 ```
+v2/         model.py  train.py  generate.py  test_model.py  kaggle.ipynb   # version 2
 model/      config.py  attention.py  moe.py  transformer.py  model.py   # the architecture
 train/      train.py  finetune.py  generate.py  interactive.py  chat.py # as they ran
 pipeline/   clean_obsidian.py  clean_parquet.py  clean_code.py  train_tokenizer.py  tokenize_data.py
